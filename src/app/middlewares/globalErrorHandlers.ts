@@ -1,5 +1,6 @@
 import {Request,Response, NextFunction } from "express"
-import AppError from "../errorHelpers/appError"
+import AppError from "../errorHelpers/AppError"
+
 
 
 export const globalErrorHandler = async (err: any, req: Request, res: Response, next: NextFunction) => {
